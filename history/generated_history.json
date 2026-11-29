@@ -2983,6 +2983,22 @@
       "quote": "The ultimate value of life depends not on what we receive but on what we give.",
       "author": "Albert Einstein",
       "status": "completed"
+    },
+    {
+      "id": "vid_20261129_001",
+      "date": "2026-11-29",
+      "theme": "The Subtle Echoes of Our Inner Landscape",
+      "quote": "We are always in motion. We are always changing. We are always growing. We are always learning. We are always evolving. We are always becoming.",
+      "author": "Oprah Winfrey",
+      "status": "completed"
+    },
+    {
+      "id": "vid_20261129_002",
+      "date": "2026-11-29",
+      "theme": "The Wisdom of the Present Moment",
+      "quote": "The only way to make sense out of change is to plunge into it, move with it, and join the dance.",
+      "author": "Alan Watts",
+      "status": "completed"
     }
   ]
 }
