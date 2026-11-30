@@ -2999,6 +2999,22 @@
       "quote": "The only way to make sense out of change is to plunge into it, move with it, and join the dance.",
       "author": "Alan Watts",
       "status": "completed"
+    },
+    {
+      "id": "vid_20261130_001",
+      "date": "2026-11-30",
+      "theme": "The Symphony of Self-Mastery",
+      "quote": "The greatest victory is that over oneself.",
+      "author": "Aristotle",
+      "status": "error"
+    },
+    {
+      "id": "vid_20261130_002",
+      "date": "2026-11-30",
+      "theme": "The Unwavering North Star of Purpose",
+      "quote": "The man who has a why to live for can bear with almost any how.",
+      "author": "Friedrich Nietzsche",
+      "status": "completed"
     }
   ]
 }
