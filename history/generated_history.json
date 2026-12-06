@@ -3063,6 +3063,22 @@
       "quote": "The greatest deception men suffer is from their own opinions.",
       "author": "Leonardo da Vinci",
       "status": "completed"
+    },
+    {
+      "id": "vid_20261206_001",
+      "date": "2026-12-06",
+      "theme": "The Architecture of Inner Worth",
+      "quote": "It is not the critic who counts; not the man who points out how the strong man stumbles, or where the doer of deeds could have done them better. The credit belongs to the man who is actually in the arena, whose face is marred by dust and sweat and blood; who strives valiantly; who errs, who comes short again and again, because there is no effort without error and shortcoming; but who does actually strive to do the deeds; who knows great enthusiasms, the great devotions; who spends himself in a worthy cause; who at the best knows in the end the triumph of high achievement, and who at the worst, if he fails, at least fails while daring greatly, so that his place shall never be with those cold and timid souls who neither know victory nor defeat.",
+      "author": "Theodore Roosevelt",
+      "status": "completed"
+    },
+    {
+      "id": "vid_20261206_002",
+      "date": "2026-12-06",
+      "theme": "The Unseen Sculptor of Our Character",
+      "quote": "We are what we repeatedly do. Excellence, then, is not an act, but a habit.",
+      "author": "Will Durant",
+      "status": "completed"
     }
   ]
 }
