@@ -3095,6 +3095,22 @@
       "quote": "Man is not what he thinks he is. He is what he hides.",
       "author": "André Gide",
       "status": "error"
+    },
+    {
+      "id": "vid_20261208_001",
+      "date": "2026-12-08",
+      "theme": "The Courage to Forge Your Own Path",
+      "quote": "The future belongs to those who believe in the beauty of their dreams.",
+      "author": "Eleanor Roosevelt",
+      "status": "completed"
+    },
+    {
+      "id": "vid_20261208_002",
+      "date": "2026-12-08",
+      "theme": "The Foundation of True Freedom",
+      "quote": "The price of anything you want is the thing you have to give up for it.",
+      "author": "Henry David Thoreau",
+      "status": "completed"
     }
   ]
 }
