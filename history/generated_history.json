@@ -3143,6 +3143,22 @@
       "quote": "No act of kindness, no matter how small, is ever wasted. It always makes a difference. It's alwaysБлагодарность.",
       "author": "Aesop",
       "status": "error"
+    },
+    {
+      "id": "vid_20261211_001",
+      "date": "2026-12-11",
+      "theme": "The Unfolding Dialogue of Self-Discovery",
+      "quote": "The unexamined life is not worth living.",
+      "author": "Socrates",
+      "status": "completed"
+    },
+    {
+      "id": "vid_20261211_002",
+      "date": "2026-12-11",
+      "theme": "The Unseen Power of Embracing Imperfection",
+      "quote": "The only way to make sense out of change is to plunge into it, move with it, and join the dance.",
+      "author": "Alan Watts",
+      "status": "completed"
     }
   ]
 }
