@@ -3191,6 +3191,22 @@
       "quote": "The truth is rarely pure and never simple.",
       "author": "Oscar Wilde",
       "status": "completed"
+    },
+    {
+      "id": "vid_20261215_001",
+      "date": "2026-12-15",
+      "theme": "The Unseen Ripples of Generosity",
+      "quote": "No one has ever become poor by giving.",
+      "author": "Anne Frank",
+      "status": "error"
+    },
+    {
+      "id": "vid_20261215_002",
+      "date": "2026-12-15",
+      "theme": "The Quiet Rebellion of Self-Awareness",
+      "quote": "The unexamined life is not worth living.",
+      "author": "Socrates",
+      "status": "error"
     }
   ]
 }
