@@ -3231,6 +3231,22 @@
       "quote": "The only way out is through.",
       "author": "Robert Frost",
       "status": "completed"
+    },
+    {
+      "id": "vid_20261216_004",
+      "date": "2026-12-16",
+      "theme": "The Courage to Create Meaning",
+      "quote": "Man is condemned to be free; because once thrown into the world, he is responsible for everything he does.",
+      "author": "Jean-Paul Sartre",
+      "status": "completed"
+    },
+    {
+      "id": "vid_20261216_005",
+      "date": "2026-12-16",
+      "theme": "The Foundation of Progress in Understanding",
+      "quote": "The only true wisdom is in knowing you know nothing.",
+      "author": "Socrates",
+      "status": "completed"
     }
   ]
 }
