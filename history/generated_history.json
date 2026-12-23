@@ -3327,6 +3327,22 @@
       "quote": "The truth is rarely pure and never simple.",
       "author": "Oscar Wilde",
       "status": "completed"
+    },
+    {
+      "id": "vid_20261223_001",
+      "date": "2026-12-23",
+      "theme": "The Power of Resolute Inquiry",
+      "quote": "The important thing is to never stop questioning. Never lose a holy curiosity.",
+      "author": "Albert Einstein",
+      "status": "completed"
+    },
+    {
+      "id": "vid_20261223_002",
+      "date": "2026-12-23",
+      "theme": "The Art of Intentional Listening",
+      "quote": "The biggest communication problem is we listen for understanding. We listen so we can reply.",
+      "author": "Stephen Covey",
+      "status": "completed"
     }
   ]
 }
