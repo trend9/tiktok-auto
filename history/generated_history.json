@@ -3375,6 +3375,30 @@
       "quote": "I have been driven by a deep conviction that the human soul has a destiny beyond the temporal, beyond the physical, beyond the finite.",
       "author": "W.E.B. Du Bois",
       "status": "completed"
+    },
+    {
+      "id": "vid_20261226_001",
+      "date": "2026-12-26",
+      "theme": "The Subtle Gravity of Self-Belief",
+      "quote": "Believe you can and you're halfway there.",
+      "author": "Theodore Roosevelt",
+      "status": "completed"
+    },
+    {
+      "id": "vid_20261226_002",
+      "date": "2026-12-26",
+      "theme": "The Unfettered Flight of Imagination",
+      "quote": "Imagination is more important than knowledge. For knowledge is limited, whereas imagination embraces the entire world, stimulating progress, giving birth to evolution.",
+      "author": "Albert Einstein",
+      "status": "duplicate_theme"
+    },
+    {
+      "id": "vid_20261226_003",
+      "date": "2026-12-26",
+      "theme": "The Steadfast Resolve in the Face of Adversity",
+      "quote": "It is not the strength of the body that counts, but the strength of the spirit.",
+      "author": "J.R.R. Tolkien",
+      "status": "completed"
     }
   ]
 }
