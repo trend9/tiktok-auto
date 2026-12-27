@@ -3399,6 +3399,30 @@
       "quote": "It is not the strength of the body that counts, but the strength of the spirit.",
       "author": "J.R.R. Tolkien",
       "status": "completed"
+    },
+    {
+      "id": "vid_20261227_001",
+      "date": "2026-12-27",
+      "theme": "The Unseen Threads of Connection",
+      "quote": "We are not isolated islands, each one of us is a piece of the continent, a part of the main.",
+      "author": "John Donne",
+      "status": "duplicate_theme"
+    },
+    {
+      "id": "vid_20261227_002",
+      "date": "2026-12-27",
+      "theme": "The Alchemy of Present Moments",
+      "quote": "There is no past, there is no future; there is only the present moment, the only time we have to be alive.",
+      "author": "Thich Nhat Hanh",
+      "status": "completed"
+    },
+    {
+      "id": "vid_20261227_003",
+      "date": "2026-12-27",
+      "theme": "The Weight of Unspoken Truths",
+      "quote": "Silence is the ultimate weapon of power.",
+      "author": "Charles de Gaulle",
+      "status": "completed"
     }
   ]
 }
