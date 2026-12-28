@@ -3423,6 +3423,38 @@
       "quote": "Silence is the ultimate weapon of power.",
       "author": "Charles de Gaulle",
       "status": "completed"
+    },
+    {
+      "id": "vid_20261228_001",
+      "date": "2026-12-28",
+      "theme": "The Seed of Greatness Within",
+      "quote": "The greatest glory in living lies not in never falling, but in rising every time we fall.",
+      "author": "Nelson Mandela",
+      "status": "duplicate_theme"
+    },
+    {
+      "id": "vid_20261228_002",
+      "date": "2026-12-28",
+      "theme": "The Unseen Architecture of Resilience",
+      "quote": "The human capacity for burden is like bamboo – far more flexible than you’d ever believe at first glance.",
+      "author": "Jodi Picoult",
+      "status": "duplicate_theme"
+    },
+    {
+      "id": "vid_20261228_003",
+      "date": "2026-12-28",
+      "theme": "The Unwavering Anchor of Purpose",
+      "quote": "The purpose of life is not to be happy. It is to be useful, to be honorable, to be compassionate, to have it make some difference that you have lived and lived well.",
+      "author": "Ralph Waldo Emerson",
+      "status": "completed"
+    },
+    {
+      "id": "vid_20261228_004",
+      "date": "2026-12-28",
+      "theme": "The Unseen Foundations of True Understanding",
+      "quote": "The price of anything is the amount of life you exchange for it.",
+      "author": "Henry David Thoreau",
+      "status": "completed"
     }
   ]
 }
