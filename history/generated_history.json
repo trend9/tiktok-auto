@@ -3487,6 +3487,22 @@
       "quote": "The world is a mirror of our own thoughts and feelings. If we want to change the world, we must first change ourselves.",
       "author": "Mahatma Gandhi",
       "status": "completed"
+    },
+    {
+      "id": "vid_20261231_001",
+      "date": "2026-12-31",
+      "theme": "The Unfolding Tapestry of Destiny",
+      "quote": "We are not prisoners of fate, but architects of our own destiny.",
+      "author": "Franklin D. Roosevelt",
+      "status": "completed"
+    },
+    {
+      "id": "vid_20261231_002",
+      "date": "2026-12-31",
+      "theme": "The Dignity of Every Endeavor",
+      "quote": "The work is not to be done for the sake of the reward, but for the sake of the work itself.",
+      "author": "Confucius",
+      "status": "completed"
     }
   ]
 }
