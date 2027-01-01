@@ -3503,6 +3503,22 @@
       "quote": "The work is not to be done for the sake of the reward, but for the sake of the work itself.",
       "author": "Confucius",
       "status": "completed"
+    },
+    {
+      "id": "vid_20270101_001",
+      "date": "2027-01-01",
+      "theme": "The Architecture of Character",
+      "quote": "Character is how you treat those who can do nothing for you.",
+      "author": "Unknown",
+      "status": "completed"
+    },
+    {
+      "id": "vid_20270101_002",
+      "date": "2027-01-01",
+      "theme": "The Profound Sculpting of Character Through Choice",
+      "quote": "We are what we repeatedly do. Excellence, then, is not an act, but a habit.",
+      "author": "Will Durant",
+      "status": "completed"
     }
   ]
 }
